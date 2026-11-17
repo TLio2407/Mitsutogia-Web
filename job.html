@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="Chi tiết vị trí tuyển dụng tại Công ty Xây dựng Thang máy Mitsutogia.">
+    <title>Chi tiết công việc — Mitsutogia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="job-detail.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Mitsutogia - trang tuyển dụng">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>Công ty Xây dựng Thang máy Mitsutogia<span class="brand-period">.</span></span>
+      </a>
+      <a class="header-link" href="index.html#open-roles">← Tất cả vị trí</a>
+    </header>
+
+    <main class="job-detail-page">
+      <div class="job-detail-wrap">
+        <nav class="job-breadcrumb" aria-label="Điều hướng">
+          <a href="index.html">Trang tuyển dụng</a><span aria-hidden="true">/</span><span>Chi tiết công việc</span>
+        </nav>
+
+        <div id="job-error" class="job-detail-error" role="alert" hidden>
+          Không tìm thấy vị trí này. <a href="index.html#open-roles">Quay lại danh sách tuyển dụng</a>
+        </div>
+
+        <div id="job-content" hidden>
+          <section class="job-detail-hero">
+            <p class="eyebrow">CƠ HỘI NGHỀ NGHIỆP <span class="eyebrow-dot"></span> MITSUTOGIA</p>
+            <h1 id="job-title">Đang tải vị trí...</h1>
+            <p id="job-description" class="job-detail-summary"></p>
+          </section>
+
+          <div class="job-detail-layout">
+            <div class="job-detail-sections">
+              <section class="job-detail-section">
+                <h2>Mô tả công việc</h2>
+                <ul id="job-responsibilities"></ul>
+              </section>
+              <section class="job-detail-section">
+                <h2>Yêu cầu công việc</h2>
+                <ul id="job-requirements"></ul>
+              </section>
+              <section class="job-detail-section">
+                <h2>Phẩm chất phù hợp</h2>
+                <ul id="job-qualities"></ul>
+              </section>
+              <section class="job-detail-section">
+                <h2>Quyền lợi</h2>
+                <ul id="job-benefits"></ul>
+              </section>
+            </div>
+
+            <aside class="job-detail-aside">
+              <p class="aside-kicker">THÔNG TIN VỊ TRÍ</p>
+              <div class="job-fact">
+                <span>Mức thu nhập</span>
+                <strong id="job-salary">6–20 triệu đồng/tháng</strong>
+              </div>
+              <div class="job-fact">
+                <span>Thời gian làm việc</span>
+                <strong id="job-schedule">Giờ hành chính</strong>
+              </div>
+              <button class="button button-dark" id="apply-link" type="button">Ứng tuyển vị trí này <span aria-hidden="true">↗</span></button>
+              <a class="aside-back-link" href="index.html#open-roles">← Xem các vị trí khác</a>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <dialog class="apply-dialog" id="apply-dialog" aria-labelledby="apply-dialog-title">
+      <div class="apply-dialog-content">
+        <button class="button button-dark apply-dialog-close" id="apply-dialog-close" type="button" aria-label="Đóng cửa sổ">×</button>
+        <h2 id="apply-dialog-title">Thông tin liên hệ ứng tuyển</h2>
+        <div class="apply-contact">
+          <span>Nhân sự</span>
+          <strong>Anh Tú</strong>
+        </div>
+        <div class="apply-contact">
+          <span>Số điện thoại</span>
+          <strong>0903362040</strong>
+        </div>
+        <div class="apply-contact">
+          <button class="button button-dark" id="open-zalo" type="button" style="background-color: #2196f3;" onclick="openZalo()">Trao đổi thêm qua Zalo</button>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="index.html" aria-label="Mitsutogia - trang tuyển dụng"><span class="brand-mark" aria-hidden="true">M</span><span>Mitsutogia<span class="brand-period">.</span></span></a>
+      <span>Công ty Xây dựng Thang máy Mitsutogia</span>
+      <span>© <span id="current-year"></span> Mitsutogia</span>
+    </footer>
+  </body>
+</html>
+<script href="script.js"></script>
+<script>
+  const phoneNum = "0903362040";
+  function openZalo(){
+    window.open(`https://zalo.me/${phoneNum}`)
+  }
+</script>
