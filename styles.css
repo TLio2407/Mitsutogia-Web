@@ -109,7 +109,7 @@ h1, h2, h3 { font-family: "Be Vietnam Pro", sans-serif; }
 h1 { margin-bottom: 20px; font-size: clamp(58px, 6.2vw, 82px); line-height: .99; letter-spacing: -5.2px; font-weight: 600; }
 h1 span, .intro h2 span, .roles-heading h2 span, .closing h2 span { color: var(--green); font-family: "Noto Serif", serif; font-weight: 400; font-style: italic; letter-spacing: -3.8px; }
 .hero-description { max-width: 360px; margin-bottom: 25px; color: var(--muted); font-size: 14px; line-height: 1.85; }
-.button { min-height: 47px; display: inline-flex; align-items: center; justify-content: center; gap: 28px; padding: 0 18px; border-radius: 3px; font-size: 11px; font-weight: 700; transition: transform .2s ease, background .2s ease; }
+.button { min-height: 47px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 0 18px; border-radius: 3px; font-size: 11px; font-weight: 700; transition: transform .2s ease, background .2s ease; }
 .button:hover { transform: translateY(-2px); }
 .button-dark { color: white; background: var(--green); }
 .button-dark:hover { background: #173c30; }
@@ -234,8 +234,10 @@ h1 span, .intro h2 span, .roles-heading h2 span, .closing h2 span { color: var(-
 .apply-contact span { color: #777b71; font-size: 10px; }
 .apply-contact strong, .apply-contact a { color: var(--ink); font-size: 14px; font-weight: 700; }
 .apply-contact a:hover { color: var(--green); }
-.apply-dialog-close { position: absolute; top: 12px; right:30px; padding: 0; border-width: 0; font-size: 24px; line-height: 1;display: flex; align-items: center; justify-content: center;background-color: white;color: grey;}
-
+.apply-dialog-close { width: 10%;position: absolute; top: 12px; right:30px; padding: 0; border-width: 0; font-size: 24px; line-height: 1;display: flex; align-items: center; justify-content: center;background-color: white;color: grey;}
+#open-zalo{
+  font-size: 15px;
+}
 @media (min-width: 1450px) { .hero { min-height: 610px; } }
 @media (max-width: 800px) {
   .main-nav { gap: 18px; margin-left: 0; }
